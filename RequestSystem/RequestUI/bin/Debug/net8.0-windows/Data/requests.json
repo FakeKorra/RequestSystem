@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "14e7a6d3-909a-43db-9948-e9255a90ab24",
+    "Title": "Не работает вход в систему",
+    "Description": "Пользователь вводит логин и пароль, но система выдаёт ошибку доступа.",
+    "AuthorName": "Абрамов Лев",
+    "CreatedAt": "2026-05-19T10:00:00",
+    "UpdatedAt": null,
+    "Status": "Новая",
+    "Priority": "Высокий",
+    "AssignedTo": null,
+    "StatusHistory": []
+  },
+  {
+    "Id": "ac44e666-fafe-497c-b704-85b7d451b1bf",
+    "Title": "Ошибка при сохранении данных",
+    "Description": "После нажатия кнопки Сохранить программа вылетает.",
+    "AuthorName": "Иванова Мария",
+    "CreatedAt": "2026-05-19T11:30:00",
+    "UpdatedAt": null,
+    "Status": "ВРаботе",
+    "Priority": "Обычный",
+    "AssignedTo": null,
+    "StatusHistory": []
+  },
+  {
+    "Id": "b3eced7c-7951-4023-aafb-a70c820d9f61",
+    "Title": "Добавить тёмную тему",
+    "Description": "Было бы удобно переключаться между светлой и тёмной темой.",
+    "AuthorName": "Петров Сергей",
+    "CreatedAt": "2026-05-19T14:20:00",
+    "UpdatedAt": null,
+    "Status": "Новая",
+    "Priority": "Низкий",
+    "AssignedTo": null,
+    "StatusHistory": []
+  },
+  {
+    "Id": "9d0047d9-4510-48e3-8065-45448f50e948",
+    "Title": "Ошибка при сохранении данных",
+    "Description": "После нажатия кнопки Сохранить программа вылетает.",
+    "AuthorName": "Иванова Мария",
+    "CreatedAt": "2026-05-21T21:51:15.6990932+03:00",
+    "UpdatedAt": null,
+    "Status": "Новая",
+    "Priority": "Обычный",
+    "AssignedTo": null,
+    "StatusHistory": []
+  }
+]

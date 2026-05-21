@@ -1,0 +1,14 @@
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\bin\Debug\net8.0-windows\RequestUI.exe
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\bin\Debug\net8.0-windows\RequestUI.deps.json
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\bin\Debug\net8.0-windows\RequestUI.runtimeconfig.json
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\bin\Debug\net8.0-windows\RequestUI.dll
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\bin\Debug\net8.0-windows\RequestUI.pdb
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.AssemblyInfoInputs.cache
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.AssemblyInfo.cs
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.csproj.CoreCompileInputs.cache
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.dll
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\refint\RequestUI.dll
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.pdb
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\RequestUI.genruntimeconfig.cache
+C:\Users\abram\RiderProjects\RequestSystem\RequestUI\obj\Debug\net8.0-windows\ref\RequestUI.dll
